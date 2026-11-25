@@ -6,7 +6,7 @@
 </HEAD>
 <BODY BGCOLOR="#FFFFDD">
 <!S><!U><!FONT COLOR="BLUE">
-m@3記念館 QA 2026/11/10改<BR>
+m@3記念館 QA 2026/11/25改<BR>
 <BR>
 [このサイト何]<BR>
 8～32bitコンピュータの記念館として収集物の記念撮影した画像を上げてます。<BR>
@@ -199,6 +199,11 @@ Ubuntu用のは標準で-m68k対応してるようですがWindows用のは標�
 <BR>
 [FM TOWNS gccのgenexp3.cをLinux上で生成]<BR>
 stricmp→strcasecmp、struct→struct __attribute__((packed))、stdint.hをincludeして変数の型をint32_tやuint32_tなどに修正する。要は関数名を変えてパディングを防いで型サイズも386仕様にする。Clangで通すならmain関数もint型にする。<BR>
+<BR>
+[PC-88VAのTSP]<BR>
+PC-88VAテクマニ(BNN版、テキスト版ともに)のコマンド・パラメーター送る記述が違ってます。パラメーター全て送るまでBUSYフラグは立ったままになります。OpenWatcom版PRJ_SPも参照してください。<BR>
+あとTSPアドレスに変換してないのでスプライトの表示が豆腐のようでした。<BR>
+(協力:理研中田博士。本当にありがとうございました。)<BR>
 <BR>
 <A HREF="index.html">[戻]</A><BR>
 </BODY>
